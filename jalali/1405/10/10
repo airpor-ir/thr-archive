@@ -829,12 +829,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست01:43 | دریافت بار"
+        "fa": "نشست01:43 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-NEC",
@@ -884,6 +884,31 @@
             "board_aircraft": [
               null,
               "EMB"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T02:42:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست01:43 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست01:43 | پایان دریافت بار"
+              }
             ]
           }
         }
@@ -2831,6 +2856,37 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T02:32:11+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI4302A": {
+      "flight_number": "SHI4302A",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T02:42:12+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -6274,6 +6330,39 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:24:24+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "ISP1826": {
+      "flight_number": "ISP1826",
+      "airline": {
+        "en": "Jsky",
+        "fa": "جی اسکای"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": "12-13",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T02:42:12+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
