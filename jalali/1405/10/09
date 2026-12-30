@@ -30,8 +30,8 @@
       "board_registration": "EP-JIA",
       "board_aircraft": "737-300",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KRU2559": {
@@ -234,8 +234,8 @@
       "board_registration": "EP-NSR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5630": {
@@ -268,8 +268,8 @@
       "board_registration": "EP-TAF",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBN6213": {
@@ -302,8 +302,8 @@
       "board_registration": "EP-THI",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1241": {
@@ -336,8 +336,8 @@
       "board_registration": "EP-FQI",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1028": {
@@ -370,8 +370,8 @@
       "board_registration": "EP-MEA",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IZG4023": {
@@ -404,8 +404,8 @@
       "board_registration": "EP-ZAT",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1094": {
@@ -438,8 +438,8 @@
       "board_registration": "EP-MJC",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "MEH4201": {
@@ -472,8 +472,8 @@
       "board_registration": "EP-MRD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4574": {
@@ -506,8 +506,8 @@
       "board_registration": "EP-MET",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRA3433": {
@@ -540,8 +540,8 @@
       "board_registration": "EP-ITM",
       "board_aircraft": "ATR",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "AXV7775": {
@@ -574,8 +574,8 @@
       "board_registration": "EP-SAP",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SJT8631": {
@@ -608,8 +608,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7056": {
@@ -642,8 +642,8 @@
       "board_registration": "EP-LCQ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4537": {
@@ -676,8 +676,8 @@
       "board_registration": "EP-MOR",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS9351": {
@@ -710,8 +710,8 @@
       "board_registration": "EP-PAC",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRB917": {
@@ -744,8 +744,8 @@
       "board_registration": "EP-MDQ",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRC0000": {
@@ -775,8 +775,8 @@
       "board_registration": "EP-ATE",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1253": {
@@ -809,8 +809,8 @@
       "board_registration": "EP-FQU",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRZ153": {
@@ -843,8 +843,8 @@
       "board_registration": "EP-SIJ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "RAI7513": {
@@ -877,8 +877,8 @@
       "board_registration": "EP-NEB",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1054": {
@@ -911,8 +911,8 @@
       "board_registration": "EP-MMT",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2369": {
@@ -945,8 +945,8 @@
       "board_registration": "EP-PUR",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SJT8601A": {
@@ -979,8 +979,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1219": {
@@ -1013,8 +1013,8 @@
       "board_registration": "EP-FQJ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KRU2501": {
@@ -1047,8 +1047,8 @@
       "board_registration": "EP-NFE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "INA6701": {
@@ -1081,8 +1081,8 @@
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "VRH5837": {
@@ -1115,8 +1115,8 @@
       "board_registration": "EP-VBM",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ISP1831": {
@@ -1149,8 +1149,8 @@
       "board_registration": "EP-JIB",
       "board_aircraft": "737-300",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2350A": {
@@ -1180,8 +1180,8 @@
       "board_registration": "EP-PUN",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7066": {
@@ -1214,8 +1214,8 @@
       "board_registration": "EP-LCK",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS4465": {
@@ -1248,8 +1248,8 @@
       "board_registration": "EP-PRA",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4573": {
@@ -1282,8 +1282,8 @@
       "board_registration": "EP-MET",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "VRH5917": {
@@ -1316,8 +1316,8 @@
       "board_registration": "EP-VAR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KRU2529": {
@@ -1350,8 +1350,8 @@
       "board_registration": "EP-OPI",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1343": {
@@ -1384,8 +1384,8 @@
       "board_registration": "EP-FQI",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "DZD9438": {
@@ -1418,8 +1418,8 @@
       "board_registration": "EP-DZI",
       "board_aircraft": "146-100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SHI4313": {
@@ -1452,8 +1452,8 @@
       "board_registration": "EP-FSA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBN6228": {
@@ -1486,8 +1486,8 @@
       "board_registration": "EP-THI",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRA3495": {
@@ -1520,8 +1520,8 @@
       "board_registration": "EP-CFR",
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "MRJ2819": {
@@ -1554,8 +1554,8 @@
       "board_registration": "EP-SSP",
       "board_aircraft": "A319",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ATS6101": {
@@ -1588,8 +1588,8 @@
       "board_registration": "EP-SMA",
       "board_aircraft": "MD88",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "MEH4161": {
@@ -1622,8 +1622,8 @@
       "board_registration": "EP-MRE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4523": {
@@ -1653,8 +1653,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TKN3101": {
@@ -1687,8 +1687,8 @@
       "board_registration": "EP-LEF",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS4439": {
@@ -1721,8 +1721,8 @@
       "board_registration": "EP-PAC",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "RAI7511": {
@@ -1755,8 +1755,8 @@
       "board_registration": "EP-NEB",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "LMB2009": {
@@ -1786,8 +1786,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "NSN4631": {
@@ -1820,8 +1820,8 @@
       "board_registration": "EP-NSD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5603": {
@@ -1854,8 +1854,8 @@
       "board_registration": "EP-TAQ",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRC851": {
@@ -1888,8 +1888,8 @@
       "board_registration": "EP-APQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS4427": {
@@ -1922,8 +1922,8 @@
       "board_registration": "EP-PRE",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1217": {
@@ -1956,8 +1956,8 @@
       "board_registration": "EP-FQU",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1211": {
@@ -1990,8 +1990,8 @@
       "board_registration": "EP-FQJ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7054": {
@@ -2024,8 +2024,8 @@
       "board_registration": "EP-LCQ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "VRH5919": {
@@ -2058,8 +2058,8 @@
       "board_registration": "EP-VAI",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "NSN4609": {
@@ -2092,8 +2092,8 @@
       "board_registration": "EP-NSR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "AXV7717": {
@@ -2126,8 +2126,8 @@
       "board_registration": "EP-SAP",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1017": {
@@ -2160,8 +2160,8 @@
       "board_registration": "EP-MJD",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRB913": {
@@ -2194,8 +2194,8 @@
       "board_registration": "EP-MDQ",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SHI5571": {
@@ -2228,8 +2228,8 @@
       "board_registration": "EP-FSL",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "RAI7541": {
@@ -2262,8 +2262,8 @@
       "board_registration": "EP-FSV",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4568": {
@@ -2296,8 +2296,8 @@
       "board_registration": "EP-MOH",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "VRH5815": {
@@ -2330,8 +2330,8 @@
       "board_registration": "EP-VBM",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2358": {
@@ -2364,8 +2364,8 @@
       "board_registration": "EP-PUO",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ISP1807": {
@@ -2398,8 +2398,8 @@
       "board_registration": "EP-JIB",
       "board_aircraft": "737-300",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -2469,8 +2469,8 @@
       "board_registration": "EP-MDR",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ATS6185": {
@@ -2503,8 +2503,8 @@
       "board_registration": "EP-SAU",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5628": {
@@ -2537,8 +2537,8 @@
       "board_registration": "EP-TAG",
       "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -2597,8 +2597,8 @@
       "board_registration": "EP-DZH",
       "board_aircraft": "146-100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1027": {
@@ -2631,8 +2631,8 @@
       "board_registration": "EP-MOR",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SHI4305": {
@@ -2665,8 +2665,8 @@
       "board_registration": "EP-FSA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SJT8625": {
@@ -2699,8 +2699,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -2759,8 +2759,8 @@
       "board_registration": "EP-TAF",
       "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -2819,8 +2819,8 @@
       "board_registration": "EP-FQI",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -2915,8 +2915,8 @@
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -2975,8 +2975,8 @@
       "board_registration": "EP-FPA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3035,8 +3035,8 @@
       "board_registration": "EP-CAQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3095,8 +3095,8 @@
       "board_registration": "EP-NFE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3155,8 +3155,8 @@
       "board_registration": "EP-CFR",
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3251,8 +3251,8 @@
       "board_registration": "EP-SMA",
       "board_aircraft": "MD.88",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3348,8 +3348,8 @@
       "board_registration": "EP-MOH",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3408,8 +3408,8 @@
       "board_registration": "EP-PAC",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3504,8 +3504,8 @@
       "board_registration": "EP-CPD",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -3600,8 +3600,8 @@
       "board_registration": "EP-LMA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -3671,8 +3671,8 @@
       "board_registration": "EP-TAQ",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -3739,8 +3739,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -3804,8 +3804,8 @@
       "board_registration": "EP-MRD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -3861,8 +3861,8 @@
       "board_registration": "EP-LEF",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -3918,8 +3918,8 @@
       "board_registration": "EP-SSN",
       "board_aircraft": "A321",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4540": {
@@ -3949,8 +3949,8 @@
       "board_registration": "EP-MJC",
       "board_aircraft": "AB6",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -4010,8 +4010,8 @@
       "board_registration": "EP-PRE",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "AXV7743": {
@@ -4041,8 +4041,8 @@
       "board_registration": "EP-SAP",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -4105,8 +4105,8 @@
       "board_registration": "EP-NSR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -4173,8 +4173,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "NSN4615": {
@@ -4204,8 +4204,8 @@
       "board_registration": "EP-NSD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ISP1833": {
@@ -4221,23 +4221,71 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-30T23:05:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T02:16:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست02:16 | دریافت بار"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-JIB",
+      "board_aircraft": "737-300",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T02:24:24+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T02:16:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست02:16 | دریافت بار"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-JIB"
+            ],
+            "board_aircraft": [
+              null,
+              "737-300"
+            ]
+          }
+        }
+      ]
     },
     "IRC861": {
       "flight_number": "IRC861",
@@ -4266,8 +4314,8 @@
       "board_registration": "EP-ATE",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -4311,8 +4359,8 @@
       "board_registration": "EP-FSV",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1072": {
@@ -4342,8 +4390,8 @@
       "board_registration": "EP-MOH",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -4387,8 +4435,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5657": {
@@ -4418,8 +4466,8 @@
       "board_registration": "EP-TAF",
       "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -4632,8 +4680,8 @@
       "board_registration": "EP-JET",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2350": {
@@ -4665,8 +4713,8 @@
       "board_registration": "EP-PUN",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1218": {
@@ -4764,8 +4812,8 @@
       "board_registration": "EP-JIB",
       "board_aircraft": "737-300",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "INA6700": {
@@ -4863,8 +4911,8 @@
       "board_registration": "EP-NFE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7067": {
@@ -4896,8 +4944,8 @@
       "board_registration": "EP-LCK",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5659": {
@@ -4929,8 +4977,8 @@
       "board_registration": "EP-TAF",
       "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2368": {
@@ -4962,8 +5010,8 @@
       "board_registration": "EP-PUR",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4572": {
@@ -4995,8 +5043,8 @@
       "board_registration": "EP-MET",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1342": {
@@ -5028,8 +5076,8 @@
       "board_registration": "EP-FQI",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBN6227": {
@@ -5061,8 +5109,8 @@
       "board_registration": "EP-THI",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "DZD9439": {
@@ -5094,8 +5142,8 @@
       "board_registration": "EP-DZI",
       "board_aircraft": "146-100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "MEH4202": {
@@ -5127,8 +5175,8 @@
       "board_registration": "EP-MRD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRA3494": {
@@ -5160,8 +5208,8 @@
       "board_registration": "EP-CFR",
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4522": {
@@ -5193,8 +5241,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "LMB2008": {
@@ -5226,8 +5274,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -5275,8 +5323,8 @@
       "board_registration": "EP-NSD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1016": {
@@ -5308,8 +5356,8 @@
       "board_registration": "EP-MJD",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "AXV7716": {
@@ -5341,8 +5389,8 @@
       "board_registration": "EP-SAP",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7057": {
@@ -5374,8 +5422,8 @@
       "board_registration": "EP-LCQ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRA3432": {
@@ -5407,8 +5455,8 @@
       "board_registration": "EP-ITJ",
       "board_aircraft": "ATR",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRB912": {
@@ -5440,8 +5488,8 @@
       "board_registration": "EP-MDQ",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS4438": {
@@ -5473,8 +5521,8 @@
       "board_registration": "EP-PAC",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1216": {
@@ -5506,8 +5554,8 @@
       "board_registration": "EP-FQU",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "NSN4608": {
@@ -5539,8 +5587,8 @@
       "board_registration": "EP-NSR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4569": {
@@ -5572,8 +5620,8 @@
       "board_registration": "EP-MOH",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "VRH5814": {
@@ -5605,8 +5653,8 @@
       "board_registration": "EP-VBM",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "RAI7510": {
@@ -5638,8 +5686,8 @@
       "board_registration": "EP-NEB",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1210": {
@@ -5671,8 +5719,8 @@
       "board_registration": "EP-FQJ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "VRH5840": {
@@ -5704,8 +5752,8 @@
       "board_registration": "EP-VAJ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ATS6184": {
@@ -5737,8 +5785,8 @@
       "board_registration": "EP-SAU",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "INA6724": {
@@ -5770,8 +5818,8 @@
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ISP1806": {
@@ -5803,8 +5851,8 @@
       "board_registration": "EP-JIB",
       "board_aircraft": "737-300",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IZG4040": {
@@ -5836,8 +5884,8 @@
       "board_registration": "EP-ZAT",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7025": {
@@ -5869,8 +5917,8 @@
       "board_registration": "EP-LCK",
       "board_aircraft": "MD82",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2312": {
@@ -5902,8 +5950,8 @@
       "board_registration": "EP-PUR",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KRU2614": {
@@ -5935,8 +5983,8 @@
       "board_registration": "EP-OPI",
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1026": {
@@ -5968,8 +6016,8 @@
       "board_registration": "EP-MOR",
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5627": {
@@ -6001,8 +6049,8 @@
       "board_registration": "EP-TAG",
       "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "QSM1260": {
@@ -6034,8 +6082,8 @@
       "board_registration": "EP-FQI",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SHI4304": {
@@ -6067,8 +6115,8 @@
       "board_registration": "EP-FSA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1055": {
@@ -6100,8 +6148,8 @@
       "board_registration": "EP-MMT",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "MRJ2818": {
@@ -6133,8 +6181,8 @@
       "board_registration": "EP-SSP",
       "board_aircraft": "A319",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SJT8624": {
@@ -6166,8 +6214,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRA3472": {
@@ -6199,8 +6247,8 @@
       "board_registration": "EP-CFR",
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "CPN6950": {
@@ -6232,8 +6280,8 @@
       "board_registration": "EP-CAQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM4541": {
@@ -6265,8 +6313,8 @@
       "board_registration": "EP-MJC",
       "board_aircraft": "AB6",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "RAI7560": {
@@ -6298,8 +6346,8 @@
       "board_registration": "EP-NEB",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "CPN046": {
@@ -6331,8 +6379,8 @@
       "board_registration": "EP-CPD",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KRU2686": {
@@ -6364,8 +6412,8 @@
       "board_registration": "EP-NFE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ATS6130": {
@@ -6397,8 +6445,8 @@
       "board_registration": "EP-SMA",
       "board_aircraft": "MD.88",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS4450": {
@@ -6430,8 +6478,8 @@
       "board_registration": "EP-PAC",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "LMB2000": {
@@ -6463,8 +6511,8 @@
       "board_registration": "EP-LMA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS9352": {
@@ -6496,8 +6544,8 @@
       "board_registration": "EP-PRE",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TKN3110": {
@@ -6529,8 +6577,8 @@
       "board_registration": "EP-LEF",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PRS4426": {
@@ -6562,8 +6610,8 @@
       "board_registration": "EP-PRA",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "KIS7081": {
@@ -6595,8 +6643,8 @@
       "board_registration": "EP-LCQ",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "TBZ5604": {
@@ -6628,8 +6676,8 @@
       "board_registration": "EP-TAQ",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRC860": {
@@ -6661,8 +6709,8 @@
       "board_registration": "EP-ATE",
       "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRM1073": {
@@ -6694,8 +6742,8 @@
       "board_registration": "EP-MOH",
       "board_aircraft": "RJ100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SHI4310": {
@@ -6727,8 +6775,8 @@
       "board_registration": "EP-FSV",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "NSN4628": {
@@ -6760,8 +6808,8 @@
       "board_registration": "EP-NSR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "SJT8616": {
@@ -6793,8 +6841,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -6875,8 +6923,8 @@
       "board_registration": "EP-SAP",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "NSN4614": {
@@ -6908,8 +6956,8 @@
       "board_registration": "EP-NSD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "PYA2359": {
@@ -6941,8 +6989,8 @@
       "board_registration": "EP-PUN",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRC610": {
@@ -6974,8 +7022,8 @@
       "board_registration": "EP-APQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "IRB974": {
@@ -7007,8 +7055,8 @@
       "board_registration": "EP-MDQ",
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": []
     },
     "ISP1832": {
@@ -7043,8 +7091,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -7106,8 +7154,8 @@
       "board_registration": "EP-NEC",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7173,8 +7221,8 @@
       "board_registration": "EP-MEE",
       "board_aircraft": "747",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7240,8 +7288,8 @@
       "board_registration": "EP-TAF",
       "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7351,8 +7399,8 @@
       "board_registration": "EP-FSA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7418,8 +7466,8 @@
       "board_registration": "EP-CAQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7518,8 +7566,8 @@
       "board_registration": "EP-NFE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7614,8 +7662,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7702,8 +7750,8 @@
       "board_registration": "EP-PAC",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7806,8 +7854,8 @@
       "board_registration": "EP-DZI",
       "board_aircraft": "146-100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -7902,8 +7950,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
@@ -7965,8 +8013,8 @@
       "board_registration": "EP-MJD",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -8061,8 +8109,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:24:24+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
