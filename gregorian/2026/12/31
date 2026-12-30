@@ -649,12 +649,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست02:25 | دریافت بار"
+        "fa": "نشست02:25 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-VAJ",
@@ -724,6 +724,31 @@
               {
                 "en": null,
                 "fa": "نشست02:25 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T03:22:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست02:25 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست02:25 | پایان دریافت بار"
               }
             ]
           }
@@ -2974,6 +2999,37 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T03:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "TBZ5657": {
+      "flight_number": "TBZ5657",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T21:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T03:22:13+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
