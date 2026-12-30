@@ -2890,6 +2890,68 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IRM1052": {
+      "flight_number": "IRM1052",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T03:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "CPN047": {
+      "flight_number": "CPN047",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T21:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T03:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
