@@ -4227,12 +4227,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست02:16 | دریافت بار"
+        "fa": "نشست02:16 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-JIB",
@@ -4282,6 +4282,31 @@
             "board_aircraft": [
               null,
               "737-300"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T03:13:20+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست02:16 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست02:16 | پایان دریافت بار"
+              }
             ]
           }
         }

@@ -545,12 +545,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست02:11 | دریافت بار"
+        "fa": "نشست02:11 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-SMA",
@@ -600,6 +600,31 @@
             "board_aircraft": [
               null,
               "MD88"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T03:13:20+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست02:11 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست02:11 | پایان دریافت بار"
+              }
             ]
           }
         }
@@ -6425,6 +6450,72 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T02:42:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI4310": {
+      "flight_number": "SHI4310",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T21:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": "11",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T03:13:20+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "CPN048": {
+      "flight_number": "CPN048",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T21:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": "12",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T03:13:20+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
