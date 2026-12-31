@@ -92,6 +92,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "975A": {
+      "flight_number": "975A",
+      "airline": {
+        "en": "Iran Airtour",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Zahedan",
+        "fa": "زاهدان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T01:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T07:22:52+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {}
