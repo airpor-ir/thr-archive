@@ -1375,13 +1375,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Cancelled",
+        "fa": "باطل شد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "باطل شد"
       },
       "belt": null,
       "board_registration": null,
@@ -1389,7 +1389,33 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T04:42:13+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "باطل شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "باطل شد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4313": {
       "flight_number": "SHI4313",
@@ -2779,12 +2805,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MMV",
+      "board_aircraft": "BAE146",
       "first_seen": "2026-12-31T02:24:24+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T04:42:13+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MMV"
+            ],
+            "board_aircraft": [
+              null,
+              "BAE146"
+            ]
+          }
+        }
+      ]
     },
     "QSM1289": {
       "flight_number": "QSM1289",
@@ -3405,6 +3445,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "PYA2315": {
+      "flight_number": "PYA2315",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پويا"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T22:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T04:42:13+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -3424,18 +3495,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "6",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MMV",
+      "board_aircraft": "BAE146",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -3500,6 +3571,39 @@
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T04:42:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-MMV"
+            ],
+            "board_aircraft": [
+              null,
+              "BAE146"
             ]
           }
         }
@@ -4001,14 +4105,14 @@
       "scheduled": "2026-12-31T06:05:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "26-27",
@@ -4025,6 +4129,35 @@
             "check_in_text": [
               null,
               "26-27"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T04:42:13+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
@@ -4044,14 +4177,14 @@
       "scheduled": "2026-12-31T06:10:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "10",
@@ -4068,6 +4201,35 @@
             "check_in_text": [
               null,
               "10"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T04:42:13+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
@@ -4923,13 +5085,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Cancelled",
+        "fa": "باطل شد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "باطل شد"
       },
       "gate": null,
       "check_in_text": "9-10",
@@ -4946,6 +5108,31 @@
             "check_in_text": [
               null,
               "9-10"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T04:42:13+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "باطل شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "باطل شد"
+              }
             ]
           }
         }
@@ -7260,6 +7447,39 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T04:22:11+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "FPI7401": {
+      "flight_number": "FPI7401",
+      "airline": {
+        "en": "FlyPersia",
+        "fa": "فلای پرشیا"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T22:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": "10",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T04:42:13+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
