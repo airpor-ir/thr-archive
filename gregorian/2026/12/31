@@ -2402,8 +2402,8 @@
       "board_registration": "EP-MRE",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:01:49+03:30",
+      "gone_at": "2026-12-31T23:11:33+03:30",
       "history": [
         {
           "at": "2026-12-31T06:22:21+03:30",
@@ -10246,12 +10246,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست22:16 | دریافت بار"
+        "fa": "نشست22:16 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-MRE",
@@ -10330,6 +10330,31 @@
               {
                 "en": null,
                 "fa": "نشست22:16 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست22:16 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:16 | پایان دریافت بار"
               }
             ]
           }
@@ -10688,12 +10713,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست22:12 | دریافت بار"
+        "fa": "نشست22:12 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-NEC",
@@ -10772,6 +10797,31 @@
               {
                 "en": null,
                 "fa": "نشست22:12 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست22:12 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:12 | پایان دریافت بار"
               }
             ]
           }
@@ -11323,10 +11373,13 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "remark": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد | طبق برنامه"
+        "fa": "اعلام ورود | طبق برنامه"
       },
       "belt": null,
       "board_registration": "EP-PUR",
@@ -11359,6 +11412,28 @@
               {
                 "en": null,
                 "fa": "تاخیردارد | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T23:11:33+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
               }
             ]
           }
@@ -11481,18 +11556,52 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "remark": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود | طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-APQ",
+      "board_aircraft": "737",
       "first_seen": "2026-12-31T05:22:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T23:11:33+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-APQ"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
+            ]
+          }
+        }
+      ]
     },
     "TBZ5630": {
       "flight_number": "TBZ5630",
