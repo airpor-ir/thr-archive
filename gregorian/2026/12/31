@@ -11421,8 +11421,8 @@
       "board_registration": "EP-MRD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:01:56+03:30",
+      "gone_at": "2026-12-31T19:11:31+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -11748,8 +11748,8 @@
       "board_registration": "EP-NSD",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:01:56+03:30",
+      "gone_at": "2026-12-31T19:11:31+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -22799,15 +22799,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T18:25:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T19:06:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد19:06"
       },
       "gate": null,
       "check_in_text": "3",
@@ -22930,6 +22930,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:11:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:06:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد19:06"
               }
             ]
           }
@@ -23751,14 +23784,24 @@
         "fa": "طبق برنامه"
       },
       "gate": null,
-      "check_in_text": "10",
+      "check_in_text": "2",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T04:42:13+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T19:11:31+03:30",
+          "changes": {
+            "check_in_text": [
+              "10",
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "IRM1053": {
       "flight_number": "IRM1053",
