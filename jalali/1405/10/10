@@ -11963,14 +11963,14 @@
       "scheduled": "2026-12-31T23:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -12000,6 +12000,35 @@
               {
                 "en": null,
                 "fa": "تاخیردارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T01:21:48+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
               }
             ]
           }
