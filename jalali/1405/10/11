@@ -1270,6 +1270,72 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "SJT8606": {
+      "flight_number": "SJT8606",
+      "airline": {
+        "en": "AsaJet",
+        "fa": "آساجت"
+      },
+      "airport": {
+        "en": "Kermanshah",
+        "fa": "کرمانشاه"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T17:31:37+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "CPN018": {
+      "flight_number": "CPN018",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T17:31:37+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
