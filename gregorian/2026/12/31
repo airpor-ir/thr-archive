@@ -4041,18 +4041,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T14:53:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود | طبق برنامه"
+        "fa": "نشست14:53 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-TAF",
@@ -4092,6 +4092,45 @@
               {
                 "en": null,
                 "fa": "اعلام ورود | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:02:09+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T14:53:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:53 | دریافت بار"
               }
             ]
           }
@@ -4345,18 +4384,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T14:56:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود | طبق برنامه"
+        "fa": "نشست14:56 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-JIB",
@@ -4396,6 +4435,45 @@
               {
                 "en": null,
                 "fa": "اعلام ورود | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:02:09+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T14:56:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:56 | دریافت بار"
               }
             ]
           }
@@ -5288,12 +5366,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:24:24+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T15:02:09+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-AOA"
+            ]
+          }
+        }
+      ]
     },
     "TBZ5624": {
       "flight_number": "TBZ5624",
@@ -16959,15 +17047,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T14:53:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد14:53"
       },
       "gate": null,
       "check_in_text": "10",
@@ -17088,6 +17176,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T15:02:09+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T14:53:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد14:53"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17107,17 +17228,17 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "1",
       "id_control": null,
-      "board_registration": null,
+      "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T21:39:37+03:30",
       "last_seen": null,
@@ -17176,6 +17297,35 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T15:02:09+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-AOA"
+            ]
+          }
         }
       ]
     },
@@ -17195,12 +17345,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "3",
@@ -17275,6 +17425,31 @@
             "board_registration": [
               null,
               "EP-ZAT"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:02:09+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
