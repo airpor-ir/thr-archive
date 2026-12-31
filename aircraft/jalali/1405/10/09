@@ -47,11 +47,12 @@
     "KIS7092": {
       "flight_number": "KIS7092",
       "registration": "EP-LCK",
-      "type": null,
+      "type": "MD82",
       "icao24": "73306b",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T09:12:14+03:30",
+      "tracked_to": "2026-12-30T09:14:11+03:30",
       "sources": [
+        "adsb.lol",
         "board THR"
       ]
     },
@@ -102,11 +103,12 @@
     "QSM1241": {
       "flight_number": "QSM1241",
       "registration": "EP-FQI",
-      "type": null,
+      "type": "F100",
       "icao24": "731a29",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T09:39:08+03:30",
+      "tracked_to": "2026-12-30T09:41:01+03:30",
       "sources": [
+        "adsb.lol",
         "board THR"
       ]
     },
@@ -267,11 +269,12 @@
     "IRZ153": {
       "flight_number": "IRZ153",
       "registration": "EP-SIJ",
-      "type": null,
+      "type": "B733",
       "icao24": "734d2a",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T11:02:06+03:30",
+      "tracked_to": "2026-12-30T11:14:46+03:30",
       "sources": [
+        "adsb.lol",
         "board THR"
       ]
     },
@@ -531,12 +534,13 @@
     "TKN3101": {
       "flight_number": "TKN3101",
       "registration": "EP-LEF",
-      "type": null,
+      "type": "B733",
       "icao24": "7330a6",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T14:32:01+03:30",
+      "tracked_to": "2026-12-30T16:08:07+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "PRS4439": {
@@ -982,34 +986,37 @@
     "SJT8617": {
       "flight_number": "SJT8617",
       "registration": "EP-JEK",
-      "type": null,
+      "type": "E145",
       "icao24": "7328ab",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T23:03:54+03:30",
+      "tracked_to": "2026-12-30T23:30:50+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "MEH4203": {
       "flight_number": "MEH4203",
       "registration": "EP-MRD",
-      "type": null,
+      "type": "B734",
       "icao24": "733644",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T21:37:34+03:30",
+      "tracked_to": "2026-12-30T23:19:02+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "TKN3111": {
       "flight_number": "TKN3111",
       "registration": "EP-LEF",
-      "type": null,
+      "type": "B733",
       "icao24": "7330a6",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T21:16:38+03:30",
+      "tracked_to": "2026-12-30T23:02:40+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "MRJ9090": {
@@ -1067,6 +1074,17 @@
         "board THR"
       ]
     },
+    "KRU2651": {
+      "flight_number": "KRU2651",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2026-12-30T23:04:06+03:30",
+      "tracked_to": "2026-12-30T23:58:47+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "NSN4615": {
       "flight_number": "NSN4615",
       "registration": "EP-NSD",
@@ -1120,6 +1138,17 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "KIS7052": {
+      "flight_number": "KIS7052",
+      "registration": "EP-LCK",
+      "type": "MD82",
+      "icao24": "73306b",
+      "tracked_from": "2026-12-30T22:51:07+03:30",
+      "tracked_to": "2026-12-31T00:26:13+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "TBZ5657": {
@@ -1237,11 +1266,12 @@
     "ISP1830": {
       "flight_number": "ISP1830",
       "registration": "EP-JIB",
-      "type": null,
+      "type": "B733",
       "icao24": "732922",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T13:10:14+03:30",
+      "tracked_to": "2026-12-30T13:21:29+03:30",
       "sources": [
+        "adsb.lol",
         "board THR"
       ]
     },
@@ -1259,12 +1289,13 @@
     "SHI4312": {
       "flight_number": "SHI4312",
       "registration": "EP-FSA",
-      "type": null,
+      "type": "B735",
       "icao24": "731a61",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T11:36:28+03:30",
+      "tracked_to": "2026-12-30T11:36:28+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "KRU2500": {
@@ -1292,12 +1323,14 @@
     "TBZ5659": {
       "flight_number": "TBZ5659",
       "registration": "EP-TAF",
-      "type": null,
+      "type": "B733",
       "icao24": "735026",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T12:17:14+03:30",
+      "tracked_to": "2026-12-30T13:38:21+03:30",
       "sources": [
-        "board THR"
+        "adsb.lol",
+        "board THR",
+        "flightradar24"
       ]
     },
     "PYA2368": {
@@ -1358,12 +1391,13 @@
     "MEH4202": {
       "flight_number": "MEH4202",
       "registration": "EP-MRD",
-      "type": null,
+      "type": "B734",
       "icao24": "733644",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T12:55:20+03:30",
+      "tracked_to": "2026-12-30T14:35:14+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "IRA3494": {
@@ -1578,12 +1612,13 @@
     "KIS7025": {
       "flight_number": "KIS7025",
       "registration": "EP-LCK",
-      "type": null,
+      "type": "MD82",
       "icao24": "73306b",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T16:50:27+03:30",
+      "tracked_to": "2026-12-30T18:08:03+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "PYA2312": {
@@ -1798,12 +1833,13 @@
     "TKN3110": {
       "flight_number": "TKN3110",
       "registration": "EP-LEF",
-      "type": null,
+      "type": "B733",
       "icao24": "7330a6",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T18:27:24+03:30",
+      "tracked_to": "2026-12-30T18:27:24+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "PRS4426": {
@@ -2035,6 +2071,17 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "TBZ5606": {
+      "flight_number": "TBZ5606",
+      "registration": "EP-TAG",
+      "type": "B735",
+      "icao24": "735027",
+      "tracked_from": "2026-12-30T23:32:58+03:30",
+      "tracked_to": "2026-12-30T23:32:58+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "IRM1053": {

@@ -256,12 +256,13 @@
     "SHI4313": {
       "flight_number": "SHI4313",
       "registration": "EP-FSA",
-      "type": null,
+      "type": "B735",
       "icao24": "731a61",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T09:55:11+03:30",
+      "tracked_to": "2026-12-31T09:55:11+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "IRM4537": {
@@ -418,6 +419,17 @@
         "board THR"
       ]
     },
+    "NSN4611": {
+      "flight_number": "NSN4611",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "KIS7066": {
       "flight_number": "KIS7066",
       "registration": "EP-LCK",
@@ -451,11 +463,33 @@
         "board THR"
       ]
     },
+    "LMB2009": {
+      "flight_number": "LMB2009",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "KRU2599": {
       "flight_number": "KRU2599",
       "registration": "EP-OPI",
       "type": null,
       "icao24": "733e09",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1276": {
+      "flight_number": "QSM1276",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
@@ -698,12 +732,13 @@
     "TKN3100": {
       "flight_number": "TKN3100",
       "registration": "EP-LEF",
-      "type": null,
+      "type": "B733",
       "icao24": "7330a6",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T06:41:05+03:30",
+      "tracked_to": "2026-12-31T06:41:05+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "DZD9419": {
@@ -731,12 +766,13 @@
     "MEH4160": {
       "flight_number": "MEH4160",
       "registration": "EP-MRE",
-      "type": null,
+      "type": "B734",
       "icao24": "733645",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T06:59:22+03:30",
+      "tracked_to": "2026-12-31T06:59:22+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "CPN024": {
@@ -753,12 +789,13 @@
     "MEH4200": {
       "flight_number": "MEH4200",
       "registration": "EP-MRD",
-      "type": null,
+      "type": "B734",
       "icao24": "733644",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T07:11:07+03:30",
+      "tracked_to": "2026-12-31T07:11:07+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "VRH5916": {
@@ -797,12 +834,13 @@
     "SHI4312": {
       "flight_number": "SHI4312",
       "registration": "EP-FSA",
-      "type": null,
+      "type": "B735",
       "icao24": "731a61",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T07:19:07+03:30",
+      "tracked_to": "2026-12-31T07:19:07+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "KIS7067": {
@@ -863,12 +901,13 @@
     "QSM1240": {
       "flight_number": "QSM1240",
       "registration": "EP-FQU",
-      "type": null,
+      "type": "RJ1H",
       "icao24": "731a35",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T07:47:15+03:30",
+      "tracked_to": "2026-12-31T07:47:15+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "IRA3481": {
@@ -984,12 +1023,13 @@
     "IZG4030": {
       "flight_number": "IZG4030",
       "registration": "EP-ZAV",
-      "type": null,
+      "type": "A320",
       "icao24": "736836",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T09:42:01+03:30",
+      "tracked_to": "2026-12-31T09:42:01+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "VRH5836": {
@@ -1080,11 +1120,44 @@
         "board THR"
       ]
     },
+    "NSN4610": {
+      "flight_number": "NSN4610",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "QSM1288": {
       "flight_number": "QSM1288",
       "registration": "EP-FQI",
       "type": null,
       "icao24": "731a29",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1277": {
+      "flight_number": "QSM1277",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "LMB2008": {
+      "flight_number": "LMB2008",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
