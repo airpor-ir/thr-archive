@@ -1126,12 +1126,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-DZH",
+      "board_aircraft": "146-100",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-DZH"
+            ],
+            "board_aircraft": [
+              null,
+              "146-100"
+            ]
+          }
+        }
+      ]
     },
     "PYA2325": {
       "flight_number": "PYA2325",
@@ -1188,12 +1202,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-NSD",
+      "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-NSD"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
+            ]
+          }
+        }
+      ]
     },
     "TBN6232": {
       "flight_number": "TBN6232",
@@ -1219,12 +1247,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-THI",
+      "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-THI"
+            ],
+            "board_aircraft": [
+              null,
+              "RJ85"
+            ]
+          }
+        }
+      ]
     },
     "MEH4201": {
       "flight_number": "MEH4201",
@@ -1250,12 +1292,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MRD",
+      "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MRD"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
+            ]
+          }
+        }
+      ]
     },
     "QSM1221": {
       "flight_number": "QSM1221",
@@ -1335,12 +1391,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MRE",
+      "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MRE"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
+            ]
+          }
+        }
+      ]
     },
     "IRA3480": {
       "flight_number": "IRA3480",
@@ -1857,12 +1927,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-VAI",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-VAI"
+            ]
+          }
+        }
+      ]
     },
     "IRM1094": {
       "flight_number": "IRM1094",
@@ -2012,12 +2092,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-CAQ",
+      "board_aircraft": "737",
       "first_seen": "2026-12-30T21:39:37+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-CAQ"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
+            ]
+          }
+        }
+      ]
     },
     "ATS6101": {
       "flight_number": "ATS6101",
@@ -2212,12 +2306,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-LEF",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T22:39:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-LEF"
+            ]
+          }
+        }
+      ]
     },
     "SJT8671": {
       "flight_number": "SJT8671",
@@ -3404,12 +3508,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MEA",
+      "board_aircraft": "RJ85",
       "first_seen": "2026-12-31T04:22:11+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MEA"
+            ],
+            "board_aircraft": [
+              null,
+              "RJ85"
+            ]
+          }
+        }
+      ]
     },
     "MRJ2838": {
       "flight_number": "MRJ2838",
@@ -4164,15 +4282,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T05:35:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T06:20:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد06:20"
       },
       "gate": null,
       "check_in_text": "12-13",
@@ -4278,6 +4396,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T06:20:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد06:20"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4294,15 +4445,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T05:45:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T06:11:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد06:11"
       },
       "gate": null,
       "check_in_text": "14-15",
@@ -4434,6 +4585,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T06:11:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد06:11"
               }
             ]
           }
@@ -4721,12 +4905,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "7",
@@ -4830,6 +5014,31 @@
             "board_aircraft": [
               null,
               "RJ85"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
@@ -5157,18 +5366,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "1",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-THI",
+      "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -5233,6 +5442,39 @@
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-THI"
+            ],
+            "board_aircraft": [
+              null,
+              "RJ85"
             ]
           }
         }
@@ -5714,7 +5956,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "12-13",
@@ -5787,6 +6029,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5806,12 +6063,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "14-15",
@@ -5856,6 +6113,31 @@
               {
                 "en": null,
                 "fa": "پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
               }
             ]
           }
@@ -6605,14 +6887,14 @@
       "scheduled": "2026-12-31T07:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "12",
@@ -6629,6 +6911,35 @@
             "check_in_text": [
               null,
               "12"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T06:22:21+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
