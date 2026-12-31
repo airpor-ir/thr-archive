@@ -890,8 +890,8 @@
       "board_registration": "EP-NEC",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T13:42:08+03:30",
+      "gone_at": "2026-12-31T13:52:13+03:30",
       "history": [
         {
           "at": "2026-12-31T02:24:24+03:30",
@@ -16435,7 +16435,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "10",
@@ -16514,6 +16514,21 @@
             "board_aircraft": [
               null,
               "EMB"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T13:52:13+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              }
             ]
           }
         }
