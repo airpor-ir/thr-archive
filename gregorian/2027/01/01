@@ -257,6 +257,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "RAI7534": {
+      "flight_number": "RAI7534",
+      "airline": {
+        "en": "Raimon Air",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T07:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T13:12:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
