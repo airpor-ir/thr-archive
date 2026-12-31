@@ -660,8 +660,8 @@
       "board_registration": "EP-VAJ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T14:22:14+03:30",
+      "gone_at": "2026-12-31T14:32:09+03:30",
       "history": [
         {
           "at": "2026-12-31T02:24:24+03:30",
@@ -3808,12 +3808,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست13:54 | دریافت بار"
+        "fa": "نشست13:54 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-AOA",
@@ -3892,6 +3892,31 @@
               {
                 "en": null,
                 "fa": "نشست13:54 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:32:09+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست13:54 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست13:54 | پایان دریافت بار"
               }
             ]
           }
@@ -4022,15 +4047,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T14:28:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست14:28 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-VAI",
@@ -4045,6 +4073,42 @@
             "board_registration": [
               null,
               "EP-VAI"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:32:09+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T14:28:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:28 | دریافت بار"
+              }
             ]
           }
         }
@@ -16488,15 +16552,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T13:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T14:22:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد14:22"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -16599,6 +16663,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:32:09+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T14:22:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد14:22"
               }
             ]
           }
