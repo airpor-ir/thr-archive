@@ -2341,12 +2341,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست11:07 | دریافت بار"
+        "fa": "نشست11:07 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-MRE",
@@ -2403,6 +2403,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست11:07 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست11:07 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2425,12 +2450,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست11:04 | دریافت بار"
+        "fa": "نشست11:04 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-IDF",
@@ -2505,6 +2530,31 @@
               {
                 "en": null,
                 "fa": "نشست11:04 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست11:04 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست11:04 | پایان دریافت بار"
               }
             ]
           }
@@ -2804,10 +2854,13 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "remark": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود | طبق برنامه"
       },
       "belt": null,
       "board_registration": "EP-SAP",
@@ -2826,6 +2879,28 @@
             "board_aircraft": [
               null,
               "MD83"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              }
             ]
           }
         }
@@ -3877,12 +3952,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-IDF",
       "board_aircraft": "100",
       "first_seen": "2026-12-31T02:24:24+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-IDF"
+            ]
+          }
+        }
+      ]
     },
     "KRU2599": {
       "flight_number": "KRU2599",
@@ -4938,12 +5023,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MRE",
+      "board_aircraft": "737",
       "first_seen": "2026-12-31T03:42:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MRE"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
+            ]
+          }
+        }
+      ]
     },
     "FPI7439": {
       "flight_number": "FPI7439",
@@ -5321,12 +5420,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-VAJ",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T05:22:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-VAJ"
+            ]
+          }
+        }
+      ]
     },
     "IRC601": {
       "flight_number": "IRC601",
@@ -13143,15 +13252,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T12:00:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد12:00"
       },
       "gate": null,
       "check_in_text": "16-17",
@@ -13279,6 +13388,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T12:00:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد12:00"
               }
             ]
           }
@@ -13726,18 +13868,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "9-10",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MRE",
+      "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -13806,6 +13948,39 @@
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-MRE"
+            ],
+            "board_aircraft": [
+              null,
+              "737"
             ]
           }
         }
@@ -13957,12 +14132,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "4",
@@ -14043,6 +14218,31 @@
               "737"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14067,7 +14267,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -14144,6 +14344,21 @@
               "EP-IDF"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -14163,17 +14378,17 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "5",
       "id_control": null,
-      "board_registration": null,
+      "board_registration": "EP-VAJ",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -14214,6 +14429,35 @@
                 "en": null,
                 "fa": "پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:02:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-VAJ"
             ]
           }
         }
