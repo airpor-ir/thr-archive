@@ -1086,15 +1086,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T07:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T09:50:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود"
+        "fa": "نشست09:50 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-ASR",
@@ -1166,6 +1169,42 @@
               {
                 "en": null,
                 "fa": "اعلام ورود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:50:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست09:50 | دریافت بار"
               }
             ]
           }
@@ -2437,12 +2476,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-TAF",
+      "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-TAF"
+            ],
+            "board_aircraft": [
+              null,
+              "737-600"
+            ]
+          }
+        }
+      ]
     },
     "VRH5917": {
       "flight_number": "VRH5917",
@@ -10673,15 +10726,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T09:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T09:41:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد09:41"
       },
       "gate": null,
       "check_in_text": "3",
@@ -10792,6 +10845,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:41:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:41"
+              }
+            ]
+          }
         }
       ]
     },
@@ -10808,15 +10894,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T09:05:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T09:43:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد09:43"
       },
       "gate": null,
       "check_in_text": "2",
@@ -10940,6 +11026,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:43:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:43"
               }
             ]
           }
@@ -11140,18 +11259,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "24-25",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-TAF",
+      "board_aircraft": "737-600",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -11216,6 +11335,39 @@
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-TAF"
+            ],
+            "board_aircraft": [
+              null,
+              "737-600"
             ]
           }
         }
@@ -11762,14 +11914,14 @@
       "scheduled": "2026-12-31T11:20:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "6",
@@ -11786,6 +11938,35 @@
             "check_in_text": [
               null,
               "6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }
