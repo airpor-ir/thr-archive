@@ -1097,8 +1097,8 @@
         "fa": "تاخیردارد"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-ASR",
+      "board_aircraft": "F100",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -1125,6 +1125,19 @@
                 "en": null,
                 "fa": "تاخیردارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:52:10+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-ASR"
+            ],
+            "board_aircraft": [
+              null,
+              "F100"
             ]
           }
         }
@@ -2014,12 +2027,22 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
+      "board_registration": "EP-VAR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:52:10+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-VAR"
+            ]
+          }
+        }
+      ]
     },
     "SJT8607": {
       "flight_number": "SJT8607",
@@ -9898,15 +9921,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T08:44:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد08:44"
       },
       "gate": null,
       "check_in_text": "16-17",
@@ -10034,6 +10057,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:52:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T08:44:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد08:44"
               }
             ]
           }
@@ -10312,12 +10368,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "3",
@@ -10403,6 +10459,31 @@
               "EP-ZAV"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T08:52:10+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -10422,17 +10503,17 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "2",
       "id_control": null,
-      "board_registration": null,
+      "board_registration": "EP-VAR",
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
@@ -10500,6 +10581,35 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T08:52:10+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-VAR"
+            ]
+          }
         }
       ]
     },
@@ -10519,12 +10629,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "8-9",
@@ -10617,6 +10727,31 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:52:10+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
               }
             ]
           }
