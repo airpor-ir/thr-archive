@@ -983,12 +983,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست07:17 | دریافت بار"
+        "fa": "نشست07:17 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-SAP",
@@ -1042,6 +1042,31 @@
               {
                 "en": null,
                 "fa": "نشست07:17 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست07:17 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست07:17 | پایان دریافت بار"
               }
             ]
           }
@@ -1124,12 +1149,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست07:12 | دریافت بار"
+        "fa": "نشست07:12 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-MJD",
@@ -1208,6 +1233,31 @@
               {
                 "en": null,
                 "fa": "نشست07:12 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست07:12 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست07:12 | پایان دریافت بار"
               }
             ]
           }
@@ -1736,12 +1786,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MET",
+      "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MET"
+            ],
+            "board_aircraft": [
+              null,
+              "RJ85"
+            ]
+          }
+        }
+      ]
     },
     "AXV7707": {
       "flight_number": "AXV7707",
@@ -1767,12 +1831,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-SAP",
+      "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-SAP"
+            ],
+            "board_aircraft": [
+              null,
+              "MD83"
+            ]
+          }
+        }
+      ]
     },
     "QSM1241": {
       "flight_number": "QSM1241",
@@ -9038,15 +9116,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T08:06:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد08:06"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -9168,6 +9246,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T08:06:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد08:06"
               }
             ]
           }
@@ -9508,18 +9619,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "16-17",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-SAP",
+      "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -9586,6 +9697,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-SAP"
+            ],
+            "board_aircraft": [
+              null,
+              "MD83"
+            ]
+          }
         }
       ]
     },
@@ -9605,18 +9749,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "7",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MET",
+      "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -9656,6 +9800,39 @@
                 "en": null,
                 "fa": "پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:12:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-MET"
+            ],
+            "board_aircraft": [
+              null,
+              "RJ85"
             ]
           }
         }
