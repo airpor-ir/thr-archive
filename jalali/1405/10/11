@@ -309,6 +309,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "MRJ2819": {
+      "flight_number": "MRJ2819",
+      "airline": {
+        "en": "Meraj Airlines",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T12:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:31:55+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -1529,6 +1560,72 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T18:21:32+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRB912": {
+      "flight_number": "IRB912",
+      "airline": {
+        "en": "Iran Airtour",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Bandar Abbas",
+        "fa": "بندرعباس"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T12:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:31:55+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRM1051": {
+      "flight_number": "IRM1051",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T12:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "146-100",
+      "first_seen": "2026-12-31T18:31:55+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
