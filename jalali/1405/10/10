@@ -11510,8 +11510,8 @@
       "board_registration": "EP-PUR",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-31T04:42:13+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T00:33:43+03:30",
+      "gone_at": "2027-01-01T00:51:12+03:30",
       "history": [
         {
           "at": "2026-12-31T15:22:18+03:30",
@@ -11825,8 +11825,8 @@
       "board_registration": "EP-APQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T05:22:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T00:33:43+03:30",
+      "gone_at": "2027-01-01T00:51:12+03:30",
       "history": [
         {
           "at": "2026-12-31T23:11:33+03:30",
@@ -12000,12 +12000,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست23:46 | دریافت بار"
+        "fa": "نشست23:46 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-JIB",
@@ -12084,6 +12084,31 @@
               {
                 "en": null,
                 "fa": "نشست23:46 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T00:51:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست23:46 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:46 | پایان دریافت بار"
               }
             ]
           }
