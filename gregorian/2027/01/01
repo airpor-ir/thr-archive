@@ -247,6 +247,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "MEH4205": {
+      "flight_number": "MEH4205",
+      "airline": {
+        "en": "Mehr Airways",
+        "fa": "مهر ایر"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T17:11:37+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -1203,6 +1234,39 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T17:01:37+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRM4525": {
+      "flight_number": "IRM4525",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Chabahar",
+        "fa": "چابهار"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A340",
+      "first_seen": "2026-12-31T17:11:37+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
