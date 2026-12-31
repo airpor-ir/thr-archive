@@ -1336,6 +1336,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "TBN6227": {
+      "flight_number": "TBN6227",
+      "airline": {
+        "en": "Taban Air",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Qeshm",
+        "fa": "قشم"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:35:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T17:41:33+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
