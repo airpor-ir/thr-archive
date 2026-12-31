@@ -867,6 +867,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "QSM1217": {
+      "flight_number": "QSM1217",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Abadan",
+        "fa": "آبادان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T14:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T21:01:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -2483,6 +2514,72 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T20:51:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "ISP1806": {
+      "flight_number": "ISP1806",
+      "airline": {
+        "en": "Jsky",
+        "fa": "جی اسکای"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T14:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T21:01:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IZG4010": {
+      "flight_number": "IZG4010",
+      "airline": {
+        "en": "Zagros Airlines",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T15:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A320",
+      "first_seen": "2026-12-31T21:01:30+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
