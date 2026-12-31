@@ -2554,12 +2554,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-JEK",
+      "board_aircraft": "EMB",
       "first_seen": "2026-12-30T22:39:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-JEK"
+            ],
+            "board_aircraft": [
+              null,
+              "EMB"
+            ]
+          }
+        }
+      ]
     },
     "LMB2009": {
       "flight_number": "LMB2009",
@@ -2919,12 +2933,26 @@
         "fa": "طبق برنامه"
       },
       "belt": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MDQ",
+      "board_aircraft": "A320",
       "first_seen": "2026-12-31T02:24:24+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-MDQ"
+            ],
+            "board_aircraft": [
+              null,
+              "A320"
+            ]
+          }
+        }
+      ]
     },
     "INA6715": {
       "flight_number": "INA6715",
@@ -7156,15 +7184,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T07:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T07:27:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد07:27"
       },
       "gate": null,
       "check_in_text": "9",
@@ -7295,6 +7323,39 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T07:27:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد07:27"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7311,15 +7372,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T07:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T07:24:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد07:24"
       },
       "gate": null,
       "check_in_text": "18-19",
@@ -7456,6 +7517,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T07:24:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد07:24"
               }
             ]
           }
@@ -7630,15 +7724,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T07:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T07:25:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد07:25"
       },
       "gate": null,
       "check_in_text": "10",
@@ -7741,6 +7835,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T07:25:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد07:25"
               }
             ]
           }
@@ -8057,12 +8184,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "5-6",
@@ -8162,6 +8289,31 @@
             "board_registration": [
               null,
               "EP-IDF"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
@@ -8449,8 +8601,8 @@
       "gate": null,
       "check_in_text": "12",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-JEK",
+      "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -8517,6 +8669,19 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "board_registration": [
+              null,
+              "EP-JEK"
+            ],
+            "board_aircraft": [
+              null,
+              "EMB"
+            ]
+          }
         }
       ]
     },
@@ -8536,18 +8701,18 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "3-4",
       "id_control": null,
-      "board_registration": null,
-      "board_aircraft": null,
+      "board_registration": "EP-MDQ",
+      "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -8591,6 +8756,39 @@
             "check_in_text": [
               "4",
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:32:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              }
+            ],
+            "board_registration": [
+              null,
+              "EP-MDQ"
+            ],
+            "board_aircraft": [
+              null,
+              "A320"
             ]
           }
         }
