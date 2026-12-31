@@ -1266,8 +1266,8 @@
       "board_registration": "EP-MJD",
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:51:35+03:30",
+      "gone_at": "2026-12-31T20:01:34+03:30",
       "history": [
         {
           "at": "2026-12-31T07:02:10+03:30",
@@ -3719,14 +3719,14 @@
       "scheduled": "2026-12-31T13:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": "EP-JEK",
@@ -3770,6 +3770,35 @@
             "board_aircraft": [
               null,
               "EMB"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
             ]
           }
         }
@@ -7072,10 +7101,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست19:47"
+        "fa": "نشست19:47 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-MRA",
@@ -7180,6 +7212,28 @@
               {
                 "en": null,
                 "fa": "نشست19:47"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست19:47"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:47 | دریافت بار"
               }
             ]
           }
@@ -7551,18 +7605,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:05:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T19:52:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود | طبق برنامه"
+        "fa": "نشست19:52 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-TAF",
@@ -7602,6 +7656,45 @@
               {
                 "en": null,
                 "fa": "اعلام ورود | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:52:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:52 | دریافت بار"
               }
             ]
           }
@@ -7934,10 +8027,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست19:43"
+        "fa": "نشست19:43 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-CFR",
@@ -8013,6 +8109,28 @@
               {
                 "en": null,
                 "fa": "نشست19:43"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست19:43"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:43 | دریافت بار"
               }
             ]
           }
@@ -8283,15 +8401,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T19:58:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست19:58 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-FQI",
@@ -8312,6 +8433,42 @@
               "F100"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:58:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:58 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8328,18 +8485,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T19:55:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود | طبق برنامه"
+        "fa": "نشست19:55 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-CPD",
@@ -8379,6 +8536,45 @@
               {
                 "en": null,
                 "fa": "اعلام ورود | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:55 | دریافت بار"
               }
             ]
           }
@@ -8434,10 +8630,13 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "remark": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود | طبق برنامه"
       },
       "belt": null,
       "board_registration": "EP-NSD",
@@ -8465,6 +8664,28 @@
             "board_registration": [
               "EP-NSR",
               "EP-NSD"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | طبق برنامه"
+              }
             ]
           }
         }
@@ -13758,8 +13979,8 @@
       "board_registration": "EP-IDF",
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:51:35+03:30",
+      "gone_at": "2026-12-31T20:01:34+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -14289,8 +14510,8 @@
       "board_registration": "EP-JEK",
       "board_aircraft": "EMB",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:51:35+03:30",
+      "gone_at": "2026-12-31T20:01:34+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -23890,15 +24111,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:40:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T20:00:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد20:00"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -24017,6 +24238,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:00:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد20:00"
               }
             ]
           }
@@ -24416,14 +24670,14 @@
       "scheduled": "2026-12-31T21:25:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "9",
@@ -24433,7 +24687,37 @@
       "first_seen": "2026-12-31T03:32:11+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:01:34+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SJT8624": {
       "flight_number": "SJT8624",
