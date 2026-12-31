@@ -1244,6 +1244,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "TBZ5660": {
+      "flight_number": "TBZ5660",
+      "airline": {
+        "en": "ATA Airlines",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T16:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T22:41:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -3507,6 +3538,72 @@
       "board_registration": null,
       "board_aircraft": "A340",
       "first_seen": "2026-12-31T22:31:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "CPN024": {
+      "flight_number": "CPN024",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T16:35:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": "9",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T22:41:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "INA6724": {
+      "flight_number": "INA6724",
+      "airline": {
+        "en": "Air1Air",
+        "fa": "اروان"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T16:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": "1",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T22:41:30+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
