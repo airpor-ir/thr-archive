@@ -11705,12 +11705,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست00:05 | دریافت بار"
+        "fa": "نشست00:05 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-VAJ",
@@ -11789,6 +11789,31 @@
               {
                 "en": null,
                 "fa": "نشست00:05 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T01:11:32+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:05 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:05 | پایان دریافت بار"
               }
             ]
           }
@@ -12011,8 +12036,8 @@
       "board_registration": "EP-JIB",
       "board_aircraft": "737-300",
       "first_seen": "2026-12-31T05:42:13+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T00:51:12+03:30",
+      "gone_at": "2027-01-01T01:11:32+03:30",
       "history": [
         {
           "at": "2026-12-31T20:11:30+03:30",
@@ -12134,12 +12159,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست00:08 | دریافت بار"
+        "fa": "نشست00:08 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-PRE",
@@ -12218,6 +12243,31 @@
               {
                 "en": null,
                 "fa": "نشست00:08 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T01:11:32+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:08 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:08 | پایان دریافت بار"
               }
             ]
           }
@@ -28240,8 +28290,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T04:22:11+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T00:51:12+03:30",
+      "gone_at": "2027-01-01T01:11:32+03:30",
       "history": [
         {
           "at": "2026-12-31T20:51:35+03:30",
