@@ -30,6 +30,68 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "4041A": {
+      "flight_number": "4041A",
+      "airline": {
+        "en": "Zagros Airlines",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T00:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "A320",
+      "first_seen": "2026-12-31T07:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SJT8625": {
+      "flight_number": "SJT8625",
+      "airline": {
+        "en": "AsaJet",
+        "fa": "آساجت"
+      },
+      "airport": {
+        "en": "Yazd",
+        "fa": "یزد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T01:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T07:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {}
