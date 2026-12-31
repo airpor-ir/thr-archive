@@ -11716,8 +11716,8 @@
       "board_registration": "EP-VAJ",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T05:22:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T01:21:48+03:30",
+      "gone_at": "2027-01-01T03:21:34+03:30",
       "history": [
         {
           "at": "2026-12-31T12:02:41+03:30",
@@ -11976,8 +11976,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T05:32:10+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T01:21:48+03:30",
+      "gone_at": "2027-01-01T03:21:34+03:30",
       "history": [
         {
           "at": "2027-01-01T00:01:34+03:30",
@@ -12199,8 +12199,8 @@
       "board_registration": "EP-PRE",
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T05:52:10+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T01:21:48+03:30",
+      "gone_at": "2027-01-01T03:21:34+03:30",
       "history": [
         {
           "at": "2026-12-31T06:12:09+03:30",
@@ -12330,8 +12330,8 @@
       "board_registration": "EP-TBH",
       "board_aircraft": "A310",
       "first_seen": "2026-12-31T06:02:14+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T01:21:48+03:30",
+      "gone_at": "2027-01-01T03:21:34+03:30",
       "history": [
         {
           "at": "2027-01-01T00:11:46+03:30",
