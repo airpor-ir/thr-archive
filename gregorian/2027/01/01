@@ -834,8 +834,8 @@
       "board_registration": "EP-LCK",
       "board_aircraft": "MD82",
       "first_seen": "2027-01-01T14:51:30+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": []
     },
     "AXV7731": {
@@ -868,8 +868,8 @@
       "board_registration": "EP-SAP",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-31T17:51:35+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2027-01-01T14:51:30+03:30",
@@ -6849,12 +6849,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست21:35 | دریافت بار"
+        "fa": "نشست21:35 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-LCK",
@@ -6904,6 +6904,31 @@
             "board_aircraft": [
               null,
               "MD82"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست21:35 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست21:35 | پایان دریافت بار"
+              }
             ]
           }
         }
@@ -7114,12 +7139,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست22:28 | دریافت بار"
+        "fa": "نشست22:28 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-SMA",
@@ -7173,6 +7198,31 @@
               {
                 "en": null,
                 "fa": "نشست22:28 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست22:28 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:28 | پایان دریافت بار"
               }
             ]
           }
@@ -7357,12 +7407,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست21:57 | دریافت بار"
+        "fa": "نشست21:57 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-LMA",
@@ -7419,6 +7469,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست21:57 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست21:57 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7434,7 +7509,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T21:45:00",
-      "estimated": null,
+      "estimated": "2027-01-02T02:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -7443,7 +7518,7 @@
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "تاخیردارد02:00"
       },
       "belt": null,
       "board_registration": "EP-FQI",
@@ -7489,6 +7564,25 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-02T02:00:00"
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد02:00"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7505,15 +7599,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T21:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:00:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "نشست23:00 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-TAF",
@@ -7555,6 +7652,42 @@
               "EP-TAF"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:00 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7577,12 +7710,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست21:48 | دریافت بار"
+        "fa": "نشست21:48 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-FSG",
@@ -7630,6 +7763,31 @@
               "EP-FSG"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست21:48 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست21:48 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7652,12 +7810,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست22:20 | دریافت بار"
+        "fa": "نشست22:20 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-LCT",
@@ -7709,6 +7867,31 @@
               "A321"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست22:20 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:20 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7731,12 +7914,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست22:02 | دریافت بار"
+        "fa": "نشست22:02 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-JEK",
@@ -7793,6 +7976,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست22:02 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:02 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7809,15 +8017,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:18:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "نشست23:18 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-LEF",
@@ -7859,6 +8070,42 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:18:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:18 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7875,15 +8122,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T22:55:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "نشست22:55 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-ZAT",
@@ -7925,6 +8175,42 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T22:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:55 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7942,14 +8228,14 @@
       "scheduled": "2027-01-01T22:35:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": "EP-SAP",
@@ -7995,6 +8281,35 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8010,16 +8325,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:50:00",
-      "estimated": "2027-01-01T23:59:00",
+      "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد23:59"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": "EP-FSA",
@@ -8065,6 +8380,39 @@
               "EP-FSA"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T23:59:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد23:59"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8081,15 +8429,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:14:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست23:14 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-VAJ",
@@ -8097,7 +8448,44 @@
       "first_seen": "2027-01-01T14:51:30+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:14:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:14 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "MEH4203": {
       "flight_number": "MEH4203",
@@ -8112,15 +8500,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:05:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:30:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست23:30 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-MRE",
@@ -8141,6 +8532,42 @@
               "737"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:30 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8157,15 +8584,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T22:47:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود"
+        "fa": "نشست22:47 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-PUR",
@@ -8215,6 +8645,42 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T22:47:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:47 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8233,13 +8699,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد"
       },
       "belt": null,
       "board_registration": "EP-TAG",
@@ -8254,6 +8720,31 @@
             "board_registration": [
               null,
               "EP-TAG"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              }
             ]
           }
         }
@@ -8272,15 +8763,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:26:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست23:26 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-NEB",
@@ -8301,6 +8795,42 @@
               "EMB"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:26:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:26 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8317,15 +8847,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:31:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست23:31 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-ATE",
@@ -8344,6 +8877,42 @@
             "board_aircraft": [
               null,
               "F100"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:31:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:31 | دریافت بار"
+              }
             ]
           }
         }
@@ -8448,15 +9017,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:34:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست23:34 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-MDQ",
@@ -8475,6 +9047,42 @@
             "board_aircraft": [
               null,
               "A320"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:34:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:34 | دریافت بار"
+              }
             ]
           }
         }
@@ -10832,8 +11440,8 @@
       "board_registration": "EP-NFE",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T16:31:32+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2027-01-01T03:21:34+03:30",
@@ -10908,8 +11516,8 @@
       "board_registration": "EP-CAQ",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T17:01:37+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2026-12-31T22:11:34+03:30",
@@ -10988,8 +11596,8 @@
       "board_registration": "EP-MMT",
       "board_aircraft": "A340",
       "first_seen": "2026-12-31T17:11:37+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2026-12-31T22:11:34+03:30",
@@ -11068,8 +11676,8 @@
       "board_registration": "EP-NSR",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T22:01:37+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2026-12-31T22:11:34+03:30",
@@ -11241,8 +11849,8 @@
       "board_registration": "EP-CPD",
       "board_aircraft": "MD83",
       "first_seen": "2026-12-31T17:31:37+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2026-12-31T22:11:34+03:30",
@@ -11401,8 +12009,8 @@
       "board_registration": "EP-AOA",
       "board_aircraft": "737",
       "first_seen": "2026-12-31T17:51:35+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T22:31:34+03:30",
+      "gone_at": "2027-01-02T00:01:31+03:30",
       "history": [
         {
           "at": "2026-12-31T22:11:34+03:30",
@@ -17461,15 +18069,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:20:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2027-01-01T22:32:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد22:32"
       },
       "gate": null,
       "check_in_text": "18-19",
@@ -17521,6 +18129,39 @@
               "EP-NSD"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T22:32:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد22:32"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17537,18 +18178,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T23:51:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
-      "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
-      },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد | پایان پذیرش مسافر"
+        "fa": "پروازکرد23:51"
       },
       "gate": null,
       "check_in_text": "9-10",
@@ -17598,6 +18236,42 @@
               "MD88"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:51:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد | پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد23:51"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17614,15 +18288,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+      "actual": "2027-01-01T23:07:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+        "fa": "پروازکرد23:07"
       },
       "gate": null,
       "check_in_text": "9",
@@ -17665,6 +18339,39 @@
               "EP-FSG"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:07:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد23:07"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17681,15 +18388,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:05:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+      "actual": "2027-01-01T23:10:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر | در حال سوار شدن"
+        "fa": "پروازکرد23:10"
       },
       "gate": null,
       "check_in_text": "6-7",
@@ -17732,6 +18439,39 @@
               "EP-MJD"
             ]
           }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:10:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد23:10"
+              }
+            ]
+          }
         }
       ]
     },
@@ -17748,15 +18488,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+      "actual": "2027-01-01T23:16:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پروازکرد23:16"
       },
       "gate": null,
       "check_in_text": "12,14",
@@ -17810,6 +18550,39 @@
             "board_aircraft": [
               null,
               "EMB"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T23:16:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد23:16"
+              }
             ]
           }
         }
