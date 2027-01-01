@@ -7524,8 +7524,8 @@
       "board_registration": "EP-FQI",
       "board_aircraft": "F100",
       "first_seen": "2027-01-01T14:51:30+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:43:33+03:30",
+      "gone_at": "2027-01-02T01:41:34+03:30",
       "history": [
         {
           "at": "2027-01-01T18:31:33+03:30",
@@ -8262,12 +8262,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست00:24 | دریافت بار"
+        "fa": "نشست00:24 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-SAP",
@@ -8378,6 +8378,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T01:41:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:24 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:24 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8400,12 +8425,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست00:20 | دریافت بار"
+        "fa": "نشست00:20 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-FSA",
@@ -8520,6 +8545,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T01:41:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:20 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:20 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8624,8 +8674,8 @@
       "board_registration": "EP-MRE",
       "board_aircraft": "737",
       "first_seen": "2027-01-01T14:51:30+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:43:33+03:30",
+      "gone_at": "2027-01-02T01:41:34+03:30",
       "history": [
         {
           "at": "2027-01-01T18:11:33+03:30",
@@ -8829,15 +8879,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-02T01:14:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "نشست01:14 | دریافت بار"
       },
       "belt": null,
       "board_registration": "EP-TAG",
@@ -8879,6 +8932,42 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T01:41:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-02T01:14:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "نشست01:14 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8912,8 +9001,8 @@
       "board_registration": "EP-NEB",
       "board_aircraft": "EMB",
       "first_seen": "2027-01-01T14:51:30+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:43:33+03:30",
+      "gone_at": "2027-01-02T01:41:34+03:30",
       "history": [
         {
           "at": "2027-01-01T22:31:34+03:30",
@@ -9021,8 +9110,8 @@
       "board_registration": "EP-ATE",
       "board_aircraft": "F100",
       "first_seen": "2027-01-01T14:51:30+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:43:33+03:30",
+      "gone_at": "2027-01-02T01:41:34+03:30",
       "history": [
         {
           "at": "2027-01-01T20:11:32+03:30",
@@ -9216,8 +9305,8 @@
       "board_registration": "EP-MDQ",
       "board_aircraft": "A320",
       "first_seen": "2027-01-01T14:51:30+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:43:33+03:30",
+      "gone_at": "2027-01-02T01:41:34+03:30",
       "history": [
         {
           "at": "2027-01-01T18:31:33+03:30",
