@@ -1,0 +1,49 @@
+{
+  "arrivals": {
+    "RAI7549": {
+      "flight_number": "RAI7549",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN049": {
+      "flight_number": "CPN049",
+      "registration": "EP-CPD",
+      "type": null,
+      "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IZG4041A": {
+      "flight_number": "IZG4041A",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB975A": {
+      "flight_number": "IRB975A",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {}
+}

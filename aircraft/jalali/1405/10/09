@@ -81,12 +81,13 @@
     "TBZ5630": {
       "flight_number": "TBZ5630",
       "registration": "EP-TAF",
-      "type": null,
+      "type": "B733",
       "icao24": "735026",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T10:26:10+03:30",
+      "tracked_to": "2026-12-30T11:01:19+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "TBN6213": {
@@ -964,12 +965,13 @@
     "LMB2001": {
       "flight_number": "LMB2001",
       "registration": "EP-LMA",
-      "type": null,
+      "type": "B734",
       "icao24": "7331a1",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T21:46:03+03:30",
+      "tracked_to": "2026-12-30T22:24:49+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "TBZ5605": {
@@ -1811,12 +1813,13 @@
     "LMB2000": {
       "flight_number": "LMB2000",
       "registration": "EP-LMA",
-      "type": null,
+      "type": "B734",
       "icao24": "7331a1",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T18:31:06+03:30",
+      "tracked_to": "2026-12-30T18:31:06+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "PRS9352": {

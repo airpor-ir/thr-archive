@@ -69,12 +69,13 @@
     "IRB975": {
       "flight_number": "IRB975",
       "registration": "EP-MDQ",
-      "type": null,
+      "type": "A320",
       "icao24": "733491",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T23:08:00+03:30",
+      "tracked_to": "2026-12-31T00:50:53+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "ATS6123A": {
@@ -342,6 +343,17 @@
         "board THR"
       ]
     },
+    "SJT8607": {
+      "flight_number": "SJT8607",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "RAI7541": {
       "flight_number": "RAI7541",
       "registration": "EP-NEC",
@@ -595,6 +607,17 @@
         "board THR"
       ]
     },
+    "TBZ5618": {
+      "flight_number": "TBZ5618",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "IRC3915": {
       "flight_number": "IRC3915",
       "registration": "EP-ASR",
@@ -655,6 +678,17 @@
       "registration": "EP-TAF",
       "type": null,
       "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4321": {
+      "flight_number": "SHI4321",
+      "registration": "EP-FSE",
+      "type": null,
+      "icao24": "731a65",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
@@ -740,9 +774,9 @@
     },
     "NSN4625": {
       "flight_number": "NSN4625",
-      "registration": "EP-NSR",
+      "registration": "EP-NSD",
       "type": null,
-      "icao24": "733a72",
+      "icao24": "733a64",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
@@ -771,6 +805,39 @@
         "board THR"
       ]
     },
+    "CPN047": {
+      "flight_number": "CPN047",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5657": {
+      "flight_number": "TBZ5657",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "LMB2017": {
+      "flight_number": "LMB2017",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "IRZ153": {
       "flight_number": "IRZ153",
       "registration": "EP-SIR",
@@ -782,11 +849,44 @@
         "board THR"
       ]
     },
+    "SJT8617": {
+      "flight_number": "SJT8617",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "MEH4203": {
       "flight_number": "MEH4203",
       "registration": "EP-MRE",
       "type": null,
       "icao24": "733645",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "FPI7439": {
+      "flight_number": "FPI7439",
+      "registration": "EP-FPA",
+      "type": null,
+      "icao24": "731a01",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ATS6147": {
+      "flight_number": "ATS6147",
+      "registration": "EP-SMA",
+      "type": null,
+      "icao24": "734da1",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
@@ -815,6 +915,17 @@
         "board THR"
       ]
     },
+    "NSN4621": {
+      "flight_number": "NSN4621",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "IRM1080": {
       "flight_number": "IRM1080",
       "registration": "EP-MEA",
@@ -837,6 +948,17 @@
         "board THR"
       ]
     },
+    "TKN3103": {
+      "flight_number": "TKN3103",
+      "registration": "EP-LEF",
+      "type": null,
+      "icao24": "7330a6",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "PYA2315": {
       "flight_number": "PYA2315",
       "registration": "EP-PUR",
@@ -853,6 +975,39 @@
       "registration": "EP-VAJ",
       "type": null,
       "icao24": "73582a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC601": {
+      "flight_number": "IRC601",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5630": {
+      "flight_number": "TBZ5630",
+      "registration": "EP-TAF",
+      "type": "B733",
+      "icao24": "735026",
+      "tracked_from": "2027-01-01T00:11:00+03:30",
+      "tracked_to": "2027-01-01T01:27:11+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "ISP1827": {
+      "flight_number": "ISP1827",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
@@ -1373,6 +1528,17 @@
         "board THR"
       ]
     },
+    "SJT8606": {
+      "flight_number": "SJT8606",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "IRM4572": {
       "flight_number": "IRM4572",
       "registration": "EP-MOH",
@@ -1516,6 +1682,17 @@
         "board THR"
       ]
     },
+    "TBZ5617": {
+      "flight_number": "TBZ5617",
+      "registration": "EP-TAQ",
+      "type": "MD83",
+      "icao24": "735031",
+      "tracked_from": "2026-12-31T14:19:42+03:30",
+      "tracked_to": "2026-12-31T14:19:42+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "RAI7514": {
       "flight_number": "RAI7514",
       "registration": "EP-NEB",
@@ -1637,11 +1814,231 @@
         "board THR"
       ]
     },
+    "NSN4624": {
+      "flight_number": "NSN4624",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
     "SHI4303": {
       "flight_number": "SHI4303",
       "registration": "EP-FSV",
       "type": null,
       "icao24": "731a76",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KIS7081": {
+      "flight_number": "KIS7081",
+      "registration": "EP-LCK",
+      "type": null,
+      "icao24": "73306b",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN046": {
+      "flight_number": "CPN046",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "LMB2016": {
+      "flight_number": "LMB2016",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2614": {
+      "flight_number": "KRU2614",
+      "registration": "EP-OPI",
+      "type": null,
+      "icao24": "733e09",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TKN3102": {
+      "flight_number": "TKN3102",
+      "registration": "EP-LEF",
+      "type": null,
+      "icao24": "7330a6",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC3790": {
+      "flight_number": "IRC3790",
+      "registration": "EP-ASR",
+      "type": null,
+      "icao24": "730672",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "FPI7438": {
+      "flight_number": "FPI7438",
+      "registration": "EP-FPA",
+      "type": null,
+      "icao24": "731a01",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ATS6146": {
+      "flight_number": "ATS6146",
+      "registration": "EP-SMA",
+      "type": null,
+      "icao24": "734da1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5658": {
+      "flight_number": "TBZ5658",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8616": {
+      "flight_number": "SJT8616",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB974": {
+      "flight_number": "IRB974",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5629": {
+      "flight_number": "TBZ5629",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4320": {
+      "flight_number": "SHI4320",
+      "registration": "EP-FSE",
+      "type": null,
+      "icao24": "731a65",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1826": {
+      "flight_number": "ISP1826",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4310": {
+      "flight_number": "SHI4310",
+      "registration": "EP-FSG",
+      "type": null,
+      "icao24": "731a67",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN048": {
+      "flight_number": "CPN048",
+      "registration": "EP-CPD",
+      "type": null,
+      "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7548": {
+      "flight_number": "RAI7548",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "FPI7401": {
+      "flight_number": "FPI7401",
+      "registration": "EP-FPA",
+      "type": null,
+      "icao24": "731a01",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1053": {
+      "flight_number": "IRM1053",
+      "registration": "EP-MMT",
+      "type": null,
+      "icao24": "7335b4",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
