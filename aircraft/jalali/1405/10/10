@@ -423,12 +423,13 @@
     "IRM4573": {
       "flight_number": "IRM4573",
       "registration": "EP-MOH",
-      "type": null,
+      "type": "RJ1H",
       "icao24": "7335e8",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T15:19:14+03:30",
+      "tracked_to": "2026-12-31T16:29:22+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "ISP1813": {
@@ -1542,12 +1543,13 @@
     "IRM4572": {
       "flight_number": "IRM4572",
       "registration": "EP-MOH",
-      "type": null,
+      "type": "RJ1H",
       "icao24": "7335e8",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-31T13:13:11+03:30",
+      "tracked_to": "2026-12-31T13:13:11+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     },
     "QSM1288": {

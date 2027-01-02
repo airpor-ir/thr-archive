@@ -1,0 +1,126 @@
+{
+  "arrivals": {
+    "ISP1805A": {
+      "flight_number": "ISP1805A",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC3781": {
+      "flight_number": "IRC3781",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "FPI7427": {
+      "flight_number": "FPI7427",
+      "registration": "EP-FPA",
+      "type": null,
+      "icao24": "731a01",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7527": {
+      "flight_number": "RAI7527",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4625A": {
+      "flight_number": "NSN4625A",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PRS9353": {
+      "flight_number": "PRS9353",
+      "registration": "EP-PRE",
+      "type": null,
+      "icao24": "734245",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2639": {
+      "flight_number": "KRU2639",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8625": {
+      "flight_number": "SJT8625",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1253": {
+      "flight_number": "QSM1253",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4617": {
+      "flight_number": "NSN4617",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ATS6147": {
+      "flight_number": "ATS6147",
+      "registration": "EP-SMA",
+      "type": null,
+      "icao24": "734da1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {}
+}
